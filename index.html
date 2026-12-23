@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Socialbound Marketing — Grow Beyond Boundaries</title>
+  <meta name="description" content="Socialbound Marketing helps businesses build powerful digital identities, reach the right audiences, and grow strategically online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Inline guards: apply saved theme before paint (no flash) & skip repeat loader */
+    try {
+      var savedTheme = localStorage.getItem("sb_theme");
+      document.documentElement.setAttribute("data-theme", savedTheme === "dark" ? "dark" : "light");
+      if (sessionStorage.getItem("sb_intro_seen") === "1" ||
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("skip-loader");
+      }
+    } catch (e) {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+  </script>
+</head>
+<body class="modern-home" data-page="home">
+  <!-- 1. Short Logo Intro Loader (once per session, < 1.5s, wipes into hero) -->
+  <div class="sb-loader" id="sb-loader" aria-hidden="true">
+    <div class="sb-loader__inner">
+      <img id="sb-loader-logo" src="assets/logo-green.png" alt="" width="1192" height="284" data-theme-logo data-logo-light="assets/logo-green.png" data-logo-dark="assets/logo-cream.png">
+      <span class="sb-loader__bar"><i></i></span>
+    </div>
+  </div>
+  <script>
+    if (document.documentElement.getAttribute("data-theme") === "dark") {
+      var ll = document.getElementById("sb-loader-logo");
+      if (ll) ll.src = "assets/logo-cream.png";
+    }
+  </script>
+
+  <!-- Custom Desktop Cursor (pointer: fine only) -->
+  <div class="sb-cursor" id="sb-cursor" aria-hidden="true">
+    <span class="sb-cursor__label" id="sb-cursor-label"></span>
+  </div>
+
+  <!-- Page Transition Curtain -->
+  <div class="page-curtain" id="page-curtain" aria-hidden="true"></div>
+
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <!-- ================================================================
+         2. HERO — PINNED BREAKOUT + SPLITTEXT + DRAG/THROW TILES
+         ================================================================ -->
+    <section class="m-hero" id="home-hero" data-hero-stage aria-label="Introduction">
+      <div class="m-container">
+        <div class="m-hero__grid">
+          <div class="m-hero__copy" data-hero-copy>
+            <span class="m-pill-kicker" data-hero-fade>
+              <span class="m-gold-dot" aria-hidden="true"></span>
+              Digital Marketing Agency
+            </span>
+
+            <h1 class="m-hero__title" data-hero-title>Grow Beyond Boundaries<span class="m-gold-text">.</span></h1>
+
+            <p class="m-hero__sub" data-hero-fade>Your next stage of growth starts with the right digital strategy.</p>
+            <p class="m-hero__desc" data-hero-fade>We help businesses build powerful digital identities, reach the right audiences and turn online opportunities into meaningful growth through strategic digital marketing solutions.</p>
+
+            <div class="m-btn-row" data-hero-fade>
+              <a href="services.html" class="pill-btn pill-btn--cream" data-magnetic>
+                <span class="btn-roll">
+                  <span class="btn-roll__text">Explore Our Services</span>
+                  <span class="btn-roll__clone" aria-hidden="true">Explore Our Services</span>
+                </span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="contact.html" class="pill-btn pill-btn--ghost-light" data-magnetic>
+                <span class="btn-roll">
+                  <span class="btn-roll__text">Let's Talk About Your Business</span>
+                  <span class="btn-roll__clone" aria-hidden="true">Let's Talk About Your Business</span>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Floating Tiles Stage (Zero numbers, draggable on desktop) -->
+          <div class="m-tile-stage" aria-hidden="true">
+            <div class="m-stage-orb"></div>
+
+            <!-- Tile 1: Social Post -->
+            <div class="m-float-tile m-tile--social" data-float-tile data-depth="1.15" data-fly-x="-260" data-fly-y="-210" data-fly-r="-12" data-cursor-label="Drag">
+              <div class="m-tile-drag" data-drag-body>
+                <div class="m-drift m-drift--a">
+                  <div class="m-social-head">
+                    <span class="m-social-avatar"></span>
+                    <div class="m-social-meta">
+                      <span class="m-bar m-bar--md"></span>
+                      <span class="m-bar m-bar--sm"></span>
+                    </div>
+                    <span class="m-tile-tag">Social</span>
+                  </div>
+                  <div class="m-social-media">
+                    <svg viewBox="0 0 220 120" fill="none">
+                      <rect width="220" height="120" rx="12" fill="#163B2E"/>
+                      <circle cx="164" cy="36" r="24" fill="#B89B5E" fill-opacity="0.88"/>
+                      <path d="M-10 105 C40 60, 88 122, 138 78 C176 44, 200 72, 232 52 L232 130 L-10 130 Z" fill="#FAF6EE" fill-opacity="0.18"/>
+                      <path d="M-10 116 C55 82, 110 128, 170 86 C198 66, 214 82, 232 74 L232 130 L-10 130 Z" fill="#FAF6EE" fill-opacity="0.92"/>
+                    </svg>
+                  </div>
+                  <div class="m-social-actions">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>
+                    <svg class="is-end" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"/></svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tile 2: Message Bubble -->
+            <div class="m-float-tile m-tile--message" data-float-tile data-depth="0.85" data-fly-x="270" data-fly-y="-180" data-fly-r="11" data-cursor-label="Drag">
+              <div class="m-tile-drag" data-drag-body>
+                <div class="m-drift m-drift--b">
+                  <div class="m-msg m-msg--in"><span>Strategy brief ready</span></div>
+                  <div class="m-msg m-msg--out">
+                    <span>Let's launch</span>
+                    <span class="m-typing"><i></i><i></i><i></i></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tile 3: Search Bar -->
+            <div class="m-float-tile m-tile--search" data-float-tile data-depth="1.35" data-fly-x="-240" data-fly-y="220" data-fly-r="-9" data-cursor-label="Drag">
+              <div class="m-tile-drag" data-drag-body>
+                <div class="m-drift m-drift--c">
+                  <div class="m-search-pill">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+                    <span>your brand online</span>
+                    <span class="m-gold-dot"></span>
+                  </div>
+                  <div class="m-search-results">
+                    <span class="m-bar m-bar--lg is-cream"></span>
+                    <span class="m-bar m-bar--sm is-cream-soft"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tile 4: Abstract Chart (No numbers) -->
+            <div class="m-float-tile m-tile--chart" data-float-tile data-depth="1.0" data-fly-x="265" data-fly-y="215" data-fly-r="10" data-cursor-label="Drag">
+              <div class="m-tile-drag" data-drag-body>
+                <div class="m-drift m-drift--d">
+                  <div class="m-chart-head">
+                    <span>Momentum</span>
+                    <span class="m-gold-dot"></span>
+                  </div>
+                  <svg class="m-chart-svg" viewBox="0 0 180 86" fill="none">
+                    <rect x="8" y="54" width="16" height="24" rx="5" fill="#1F4D3A" fill-opacity="0.22"/>
+                    <rect x="36" y="42" width="16" height="36" rx="5" fill="#1F4D3A" fill-opacity="0.34"/>
+                    <rect x="64" y="48" width="16" height="30" rx="5" fill="#1F4D3A" fill-opacity="0.28"/>
+                    <rect x="92" y="30" width="16" height="48" rx="5" fill="#1F4D3A" fill-opacity="0.52"/>
+                    <rect x="120" y="22" width="16" height="56" rx="5" fill="#0F2E24" fill-opacity="0.82"/>
+                    <rect x="148" y="10" width="16" height="68" rx="5" fill="#0F2E24"/>
+                    <path d="M12 52 C44 40, 68 46, 100 28 C124 14, 142 18, 158 8" stroke="#B89B5E" stroke-width="2.6" stroke-linecap="round"/>
+                    <circle cx="158" cy="8" r="4.5" fill="#B89B5E"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. VELOCITY-REACTIVE MARQUEE (speed & direction respond to scroll)
+         ================================================================ -->
+    <section class="m-marquee" aria-label="Services highlight ticker">
+      <div class="m-marquee__track" data-marquee-track>
+        <div class="m-marquee__group">
+          <span>Search Engine Optimisation</span><i class="m-marquee__dot" aria-hidden="true"></i>
+          <span>Organic Social</span><i class="m-marquee__dot" aria-hidden="true"></i>
+          <span>Meta Advertising</span><i class="m-marquee__dot" aria-hidden="true"></i>
+          <span>Content Strategy</span><i class="m-marquee__dot" aria-hidden="true"></i>
+          <span>Video Editing</span><i class="m-marquee__dot" aria-hidden="true"></i>
+          <span>Brand Messaging</span><i class="m-marquee__dot" aria-hidden="true"></i>
+          <span>Email &amp; WhatsApp Marketing</span><i class="m-marquee__dot" aria-hidden="true"></i>
+          <span>Logo &amp; Graphic Design</span><i class="m-marquee__dot" aria-hidden="true"></i>
+        </div>
+        <div class="m-marquee__group" aria-hidden="true">
+          <span>Search Engine Optimisation</span><i class="m-marquee__dot"></i>
+          <span>Organic Social</span><i class="m-marquee__dot"></i>
+          <span>Meta Advertising</span><i class="m-marquee__dot"></i>
+          <span>Content Strategy</span><i class="m-marquee__dot"></i>
+          <span>Video Editing</span><i class="m-marquee__dot"></i>
+          <span>Brand Messaging</span><i class="m-marquee__dot"></i>
+          <span>Email &amp; WhatsApp Marketing</span><i class="m-marquee__dot"></i>
+          <span>Logo &amp; Graphic Design</span><i class="m-marquee__dot"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. INTRO TEXT — SCROLL-SCRUBBED WORD FILL (faded -> solid)
+         ================================================================ -->
+    <section class="m-band m-band--cream">
+      <div class="m-container">
+        <div class="m-about-panel" data-word-fill-section>
+          <div class="m-about-panel__copy">
+            <span class="m-eyebrow">About Socialbound</span>
+            <h2 class="m-h2 m-word-fill" data-word-fill>Great marketing isn't about being everywhere. It's about being where it matters.</h2>
+          </div>
+          <div class="m-about-panel__side">
+            <p class="m-body">We bring together strategy, creativity and digital expertise to help businesses establish, strengthen and expand their online presence — built for lasting growth.</p>
+            <a href="about.html" class="pill-btn pill-btn--green" data-magnetic>
+              <span class="btn-roll">
+                <span class="btn-roll__text">About Us</span>
+                <span class="btn-roll__clone" aria-hidden="true">About Us</span>
+              </span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. SERVICES — PINNED HORIZONTAL SCROLL (desktop) / STACK (mobile)
+         ================================================================ -->
+    <section class="m-hservices" id="home-services-pin" aria-label="Our services">
+      <div class="m-hservices__header m-container">
+        <div>
+          <span class="m-eyebrow">What We Do</span>
+          <h2 class="m-h2-xl">Built around five focused disciplines.</h2>
+        </div>
+        <a href="services.html" class="pill-btn pill-btn--outline-dark" data-magnetic>
+          <span class="btn-roll">
+            <span class="btn-roll__text">View All Services</span>
+            <span class="btn-roll__clone" aria-hidden="true">View All Services</span>
+          </span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="m-hservices__viewport" data-hservices-viewport>
+        <div class="m-hservices__track" data-hservices-track>
+          <!-- Panel 1: Organic Social -->
+          <a href="services.html" class="m-spanel m-tone--green" data-tilt="3">
+            <div class="m-spanel__top">
+              <span class="m-chip m-chip--light">Organic</span>
+              <span class="m-bento__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            </div>
+            <div class="m-spanel__art" aria-hidden="true">
+              <div class="anim-feed">
+                <div class="anim-feed__card is-1"></div>
+                <div class="anim-feed__card is-2"></div>
+                <div class="anim-feed__card is-3"></div>
+              </div>
+            </div>
+            <div class="m-spanel__body">
+              <h3>Organic Social</h3>
+              <p>Social media handling, management, Facebook &amp; Instagram marketing, organic engagement, branding and hashtag research.</p>
+            </div>
+          </a>
+
+          <!-- Panel 2: Paid Meta Advertising (Clearly Separate) -->
+          <a href="services.html" class="m-spanel m-tone--green-mid" data-tilt="3">
+            <div class="m-spanel__top">
+              <span class="m-chip m-chip--gold">Paid &middot; Separate Scope</span>
+              <span class="m-bento__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            </div>
+            <div class="m-spanel__art m-spanel__art--center" aria-hidden="true">
+              <svg class="anim-rings" viewBox="0 0 200 200" fill="none">
+                <circle class="r1" cx="100" cy="100" r="78" stroke="#FAF6EE" stroke-opacity="0.24" stroke-width="10"/>
+                <circle class="r2" cx="100" cy="100" r="50" stroke="#FAF6EE" stroke-opacity="0.44" stroke-width="10"/>
+                <circle class="r3" cx="100" cy="100" r="20" fill="#B89B5E"/>
+              </svg>
+            </div>
+            <div class="m-spanel__body">
+              <h3>Meta Advertising</h3>
+              <p>Dedicated paid ad campaigns scoped and priced separately from organic social management.</p>
+            </div>
+          </a>
+
+          <!-- Panel 3: Content -->
+          <a href="services.html" class="m-spanel m-tone--cream-alt" data-tilt="3">
+            <div class="m-spanel__top">
+              <span class="m-chip m-chip--dark">Production</span>
+              <span class="m-bento__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            </div>
+            <div class="m-spanel__art" aria-hidden="true">
+              <div class="anim-timeline">
+                <span class="t-row"><i class="is-a"></i></span>
+                <span class="t-row"><i class="is-b"></i></span>
+                <span class="t-row"><i class="is-c"></i></span>
+                <span class="t-row"><i class="is-d"></i></span>
+              </div>
+            </div>
+            <div class="m-spanel__body">
+              <h3>Content</h3>
+              <p>Content marketing &amp; strategy, writing, calendars, planning, filming instructions and video editing.</p>
+            </div>
+          </a>
+
+          <!-- Panel 4: Visibility -->
+          <a href="services.html" class="m-spanel m-tone--green" data-tilt="3">
+            <div class="m-spanel__top">
+              <span class="m-chip m-chip--light">Search</span>
+              <span class="m-bento__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            </div>
+            <div class="m-spanel__art" aria-hidden="true">
+              <div class="anim-search">
+                <div class="anim-search__bar">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+                  <span class="anim-search__sweep"></span>
+                </div>
+                <span class="anim-search__line is-1"></span>
+                <span class="anim-search__line is-2"></span>
+                <span class="anim-search__line is-3"></span>
+              </div>
+            </div>
+            <div class="m-spanel__body">
+              <h3>Visibility</h3>
+              <p>Search Engine Optimisation (SEO) and local business listings for stronger organic discovery.</p>
+            </div>
+          </a>
+
+          <!-- Panel 5: Brand & Outreach -->
+          <a href="services.html" class="m-spanel m-tone--cream-white" data-tilt="3">
+            <div class="m-spanel__top">
+              <span class="m-chip m-chip--dark">Identity</span>
+              <span class="m-bento__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            </div>
+            <div class="m-spanel__art" aria-hidden="true">
+              <div class="anim-brand">
+                <span class="sw is-g"></span>
+                <span class="sw is-m"></span>
+                <span class="sw is-gold"></span>
+                <span class="sw is-c"></span>
+              </div>
+            </div>
+            <div class="m-spanel__body">
+              <h3>Brand &amp; Outreach</h3>
+              <p>Brand messaging, logo &amp; graphic design, email and WhatsApp marketing.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Subtle Horizontal Progress Track (desktop only) -->
+      <div class="m-hservices__progress m-container" aria-hidden="true">
+        <span data-hservices-bar></span>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. WORKING PROCESS — STACKED CARDS (scale + dim as next slides over)
+         ================================================================ -->
+    <section class="m-band m-band--cream-alt m-process-band">
+      <div class="m-container">
+        <div class="m-section-head">
+          <div>
+            <span class="m-eyebrow">How We Work</span>
+            <h2 class="m-h2-xl">Four steps from clarity to momentum.</h2>
+          </div>
+          <p class="m-body m-body--narrow">A straightforward remote workflow so you always know what is planned, created and reviewed.</p>
+        </div>
+
+        <div class="m-stack">
+          <article class="m-stack__card m-tone--green" style="--stack-index:0" data-stack-card>
+            <span class="m-stack__scrim" aria-hidden="true"></span>
+            <div class="m-stack__meta">
+              <span class="m-chip m-chip--gold">Step 01</span>
+              <span class="m-stack__stage">Foundation</span>
+            </div>
+            <h3 class="m-stack__title">Discover &amp; Align</h3>
+            <p class="m-stack__desc">Understanding your business goals, target audience and current digital footprint before shaping a single campaign.</p>
+          </article>
+
+          <article class="m-stack__card m-tone--cream-white" style="--stack-index:1" data-stack-card>
+            <span class="m-stack__scrim" aria-hidden="true"></span>
+            <div class="m-stack__meta">
+              <span class="m-chip m-chip--dark">Step 02</span>
+              <span class="m-stack__stage">Direction</span>
+            </div>
+            <h3 class="m-stack__title">Shape Strategy</h3>
+            <p class="m-stack__desc">Mapping a tailored plan across visibility, organic social, paid Meta advertising and content — with clear separation of scope.</p>
+          </article>
+
+          <article class="m-stack__card m-tone--green-mid" style="--stack-index:2" data-stack-card>
+            <span class="m-stack__scrim" aria-hidden="true"></span>
+            <div class="m-stack__meta">
+              <span class="m-chip m-chip--light">Step 03</span>
+              <span class="m-stack__stage">Execution</span>
+            </div>
+            <h3 class="m-stack__title">Create &amp; Launch</h3>
+            <p class="m-stack__desc">Turning plans into sharp brand messaging, structured content calendars, guided video production and steady publishing.</p>
+          </article>
+
+          <article class="m-stack__card m-tone--cream-strong" style="--stack-index:3" data-stack-card>
+            <span class="m-stack__scrim" aria-hidden="true"></span>
+            <div class="m-stack__meta">
+              <span class="m-chip m-chip--dark">Step 04</span>
+              <span class="m-stack__stage">Iteration</span>
+            </div>
+            <h3 class="m-stack__title">Measure &amp; Refine</h3>
+            <p class="m-stack__desc">Sharing clear, transparent reporting and making data-informed adjustments built for sustainable growth.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         7. CASE STUDY — EXPANDING PANEL (rounded card -> full width)
+         ================================================================ -->
+    <section class="m-band m-band--cream m-case-band" data-case-section>
+      <div class="m-case-expand" data-case-expand>
+        <div class="m-case-panel m-case-panel--expand">
+          <div class="m-case-panel__visual" aria-hidden="true">
+            <div class="m-case-canvas">
+              <div class="m-case-canvas__pill">Campaign Visual Placeholder</div>
+              <svg viewBox="0 0 360 240" fill="none">
+                <rect x="24" y="28" width="136" height="184" rx="18" fill="#FAF6EE" fill-opacity="0.1"/>
+                <rect x="42" y="48" width="100" height="80" rx="12" fill="#FAF6EE" fill-opacity="0.16"/>
+                <circle cx="118" cy="74" r="14" fill="#B89B5E"/>
+                <rect x="42" y="144" width="84" height="10" rx="5" fill="#FAF6EE" fill-opacity="0.72"/>
+                <rect x="42" y="164" width="58" height="8" rx="4" fill="#FAF6EE" fill-opacity="0.34"/>
+                <rect x="182" y="28" width="154" height="84" rx="18" fill="#FAF6EE" fill-opacity="0.94"/>
+                <path d="M204 88 C228 72, 250 78, 274 58 C294 42, 304 50, 316 44" stroke="#0F2E24" stroke-width="3.2" stroke-linecap="round"/>
+                <circle cx="316" cy="44" r="5" fill="#B89B5E"/>
+                <rect x="182" y="128" width="154" height="84" rx="18" fill="#1F4D3A"/>
+                <rect x="204" y="152" width="110" height="10" rx="5" fill="#FAF6EE" fill-opacity="0.82"/>
+                <rect x="204" y="172" width="76" height="10" rx="5" fill="#B89B5E" fill-opacity="0.88"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="m-case-panel__content">
+            <span class="m-chip m-chip--gold">Sample case study (demo)</span>
+            <h2 class="m-h2">[Client Name] — Digital Growth Blueprint</h2>
+            <p class="m-body m-body--light">A full walkthrough covering client introduction, background, challenges, marketing objectives, strategy, services delivered, performance metrics and client feedback — using bracketed placeholders until real data is provided.</p>
+
+            <div class="m-case-chips">
+              <span>[Industry Sector]</span>
+              <span>[Engagement Scope]</span>
+              <span>[Result % Placeholder]</span>
+            </div>
+
+            <a href="work.html" class="pill-btn pill-btn--cream" data-magnetic>
+              <span class="btn-roll">
+                <span class="btn-roll__text">Open Case Study</span>
+                <span class="btn-roll__clone" aria-hidden="true">Open Case Study</span>
+              </span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         8. CLOSING CALL TO ACTION — OVERSIZED REVEAL + FOOTER CURTAIN
+         ================================================================ -->
+    <section class="m-band m-band--cream m-band--flush-bottom" data-cta-section>
+      <div class="m-container">
+        <div class="m-closing-cta">
+          <div class="m-closing-cta__orb" aria-hidden="true"></div>
+          <span class="m-pill-kicker">
+            <span class="m-gold-dot" aria-hidden="true"></span>
+            Start a Conversation
+          </span>
+          <h2 class="m-closing-cta__title" data-cta-title>Every Great Partnership Starts With a Conversation.</h2>
+          <p class="m-body m-body--light m-closing-cta__text">Have a business goal, a marketing challenge or a new idea? Let's discuss how Socialbound can help you move forward.</p>
+          <div class="m-btn-row">
+            <a href="contact.html" class="pill-btn pill-btn--cream pill-btn--lg" data-magnetic>
+              <span class="btn-roll">
+                <span class="btn-roll__text">Let's Talk About Your Business</span>
+                <span class="btn-roll__clone" aria-hidden="true">Let's Talk About Your Business</span>
+              </span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="careers.html" class="pill-btn pill-btn--ghost-light pill-btn--lg" data-magnetic>
+              <span class="btn-roll">
+                <span class="btn-roll__text">Explore Careers</span>
+                <span class="btn-roll__clone" aria-hidden="true">Explore Careers</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <!-- Shared Config & Chrome -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Pinned Local Vendor Libraries (file:// safe) -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/SplitText.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+
+  <!-- Home-Page Award-Style Choreography -->
+  <script src="js/home-motion.js"></script>
+</body>
+</html>
